@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 
 # Monitoring Stack: Prometheus, Grafana, Node Exporter, Alertmanager, and PagerDuty
@@ -238,3 +239,6 @@ rate(node_network_receive_bytes_total[5m])
 ```
 rate(node_network_transmit_bytes_total[5m])
 ```
+=======
+# Monitoring-Alerting-main
+>>>>>>> f5f690e54564055b46dda57bc3ca37526970329e
